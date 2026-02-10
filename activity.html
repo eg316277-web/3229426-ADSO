@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Calculadora básica</title>
+  </head>
+  <body>
+    <h2>Calculadora básica</h2>
+
+    <label>Número 1:</label>
+    <input type="text" id="num1" />
+    <br /><br />
+
+    <label>Número 2:</label>
+    <input type="text" id="num2" />
+    <br /><br />
+
+    <select id="operacion">
+      <option value="">Selecciona una opción</option>
+      <option value="suma">Suma</option>
+      <option value="resta">Resta</option>
+      <option value="multiplicacion">Multiplicación</option>
+      <option value="par o impar">Par o impar</option>
+    </select> 
+
+    <br /><br />
+
+    <button onclick="calcular()">Calcular</button>
+
+    <p id="resultado"></p>
+
+    <!-- Conexión al archivo JS -->
+    <script src="activity.js"></script>
+  </body>
+</html>
